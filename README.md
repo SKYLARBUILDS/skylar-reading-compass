@@ -146,7 +146,7 @@ Lens 5: Market structure
 ## 🎯 Install
 
 ```bash
-git clone https://github.com/SkylarWJY/skylar-reading-compass.git ~/.claude/skills/reading-compass
+git clone https://github.com/skylarbuilds/skylar-reading-compass.git ~/.claude/skills/reading-compass
 ```
 
 Then tell Claude who you are, then ask anything:
@@ -449,7 +449,7 @@ The entire structure (8 systems / 6 personas / 4 modes / 100 books) comes from *
 
 > Ex-Morgan Stanley AVP · Columbia MS Applied Analytics · LA-based.
 
-[LinkedIn](https://linkedin.com/in/SkylarWJY)
+[LinkedIn](https://linkedin.com/in/skylarbuilds)
 
 ### 📚 50+ original authors
 

@@ -139,7 +139,7 @@ Part 4 · 一句话总结
 ## 🎯 一行安装
 
 ```bash
-git clone https://github.com/SkylarWJY/skylar-reading-compass.git ~/.claude/skills/reading-compass
+git clone https://github.com/skylarbuilds/skylar-reading-compass.git ~/.claude/skills/reading-compass
 ```
 
 告诉 Claude 你是谁，再随便问：
@@ -446,7 +446,7 @@ echo "我是[人设]。在做[领域]。当前 bet: [事]。" \
 
 > 前 Morgan Stanley AVP · Columbia 应用分析硕士 · 在 LA。
 
-[LinkedIn](https://linkedin.com/in/SkylarWJY)
+[LinkedIn](https://linkedin.com/in/skylarbuilds)
 
 ### 📚 50+ 位原作者
 
